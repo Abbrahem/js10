@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة المستخدمين</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="users-container">
+        <h1>👥 نظام إدارة المستخدمين</h1>
+        <p class="subtitle">إضافة وتعديل وحذف المستخدمين بسهولة</p>
+        
+        <div class="add-user-section">
+            <h3>إضافة مستخدم جديد</h3>
+            <form id="userForm" class="user-form">
+                <div class="form-group">
+                    <input type="text" id="userName" placeholder="اسم المستخدم" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="userAge" placeholder="العمر" min="1" max="120" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="userEmail" placeholder="البريد الإلكتروني" required>
+                </div>
+                <button type="submit" id="addUser">إضافة مستخدم</button>
+            </form>
+        </div>
+        
+        <div class="users-display">
+            <h3>قائمة المستخدمين</h3>
+            <div class="table-container">
+                <table id="usersTable">
+                    <thead>
+                        <tr>
+                            <th>الاسم</th>
+                            <th>العمر</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>العمليات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="stats-section">
+            <div id="userStats"></div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
